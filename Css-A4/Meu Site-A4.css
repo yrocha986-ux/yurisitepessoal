@@ -1,0 +1,110 @@
+* {box-sizing: border-box;}
+body {font-family: Arial, Helvetica, sans-serif;}
+header {
+    background-color: black; padding: 30px; text-align: center;
+    font-size: 35px; color: white;
+}
+/* Duas colunas flutuando uma ao lado da outra */
+nav  {
+    float: left; width: 30%; background: #fff; padding: 20px;
+}
+article {
+    float: left; padding: 20px; width: 70%;
+    background-color: #f1f1f1; 
+}
+/* Formatação do menu */
+nav ul {list-style-type: none; padding: 0;}
+
+/* Tentando dar um jeito nos links para as outras páginas */
+nav {
+  display: flex;
+  gap: 20px; /* espaço entre os links */
+}
+/* Limpa o float após a seção */
+section::after {content: ""; display: table; clear: both;}
+
+footer {
+    background-color: black; padding: 10px; text-align: center; 
+    color: white;
+}
+/* Layout responsivo - Muda para duas linhas até 600 pixels */
+@media (max-width: 600px) {nav, article {width: 100%; height: auto;}
+}
+/* Tentando dar um jeito nas imagens*/
+img {
+    width: 155px;
+    height: auto;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* Animação nos arquivos */
+.arquivos-box{
+    display: grid;
+    grid-template-columns: repeat(3,350px);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.arquivos{
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.arquivos img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.arquivos p{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.arquivos:hover{
+    transform: scale(1.2);
+    transition: 0.2s;
+} 
+
+/* Links para as minhas redes */
+.contato-box {
+  display: flex;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  margin-left: 300px;
+}
+
+.contato-item {
+  background: #7a7474;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 180px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.contato-item:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+.contato-item i {
+  font-size: 30px;
+  color: #0d4c73;
+  margin-bottom: 10px;
+}
+
+.contato-item p {
+  font-weight: 600;
+}
+
+.contato-item span {
+  font-size: 13px;
+  color: #ddd6d6;
+}

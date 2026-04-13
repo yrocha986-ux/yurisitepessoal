@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site</title>
+    <link rel="stylesheet" href="../Css-A4/Meu Site-A4.css">
+    <link rel="stylesheet" type="text/css" href="../Css-A4/Formulário-A4.css">
+
+        <style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: red;
+}
+
+li.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {background-color: #f1f1f1;}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+</head>
+<body>
+     <header>
+        <h2>Site Pessoal</h2>
+    </header>
+<ul>
+  <li><a href="../index.html">Home</a></li>
+  <li><a href="Currículo-A4.html">Currículo</a></li>
+  <li><a href="Projetos-A4.html">Projetos</a></li>
+  <li><a href="Novidades-A4.html">Novidades</a></li>
+  <li><a href="Contato-A4.html">Contato</a></li>
+  </li>
+</ul>
+    <!--Esse é o esqueleto do formulário-->
+    <section>
+        <article>
+            <form action="../Css-A4/Cadastro.php" method="post" autocomplete="on">
+           <form class="formulario" method="post"> 
+        <p> Envie uma mensagem preenchendo o formulário abaixo</p>
+        
+        <div class="field">
+            <label for="nome">Seu Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome*" required>
+        </div>
+
+        <div class="field">
+            <label for="email">Seu E-Mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu E-Mail*" required>
+        </div>        
+        <div class="field radiobox">
+            <span>Deseja receber nossas novidades?</span>
+            <input type="radio" name="novidades" id="sim" value="sim" checked><label for="sim">Sim</label>
+            <input type="radio" name="novidades" id="nao" value="nao"><label for="nao">Não</label>
+        </div>
+        <div class="field">
+            <label for="mensagem">Sua mensagem:</label>
+            <textarea name="mensagem" id="mensagem" placeholder="Mensagem*" required></textarea>
+        </div>
+
+        <input type="submit" name="acao" value="Enviar">
+           </form>
+        </article>
+        
+        <h4>Minhas Redes:</h4>                  
+
+        <div class="contato-box">
+
+
+  <!--Twitter-->
+  <a href="https://x.com/YuRocha986" target="_blank" class="contato-item">
+    <i class="fa-brands fa-Twitter"></i>
+    <p>Twitter</p>
+  </a>
+
+  <!--Instagram-->
+  <a href="https://www.instagram.com/yurocha986/" target="_blank" class="contato-item">
+    <i class="fa-brands fa-instagram"></i>
+    <p>Instagram</p>
+  </a>
+   
+</div>
+    </section>
+    <footer>  
+        <p>Site Pessoal</p>
+    </footer>
+</body>
+</html>
